@@ -159,7 +159,13 @@ swig -version
 pkg-config --modversion libusb-1.0
 ```
 
-系统 Python 的主次版本需与运行机一致。若要绑定到指定版本，例如已用 pyenv 安装的 CPython 3.11.9，下面将 `py` 改为该安装目录下 `bin/python3.11` 的绝对路径，或匹配的虚拟环境解释器路径。由发行版另装解释器时，同时安装同系列的开发包。
+构建和运行使用同一 CPython 主次版本。系统 Python 的版本符合要求时，使用下方的 `py=/usr/bin/python3`。通过发行版另外安装解释器时，同时安装对应版本的开发包。
+
+需要指定 CPython 版本时，按 Python 指南第 2.2.1 节安装 pyenv，执行到 `pyenv install -s 3.11.9` 即可。自定义安装目录也在该节设置。回到这里，在能运行 `pyenv` 的同一终端中，用下面一行替换第 2 步的 `py=/usr/bin/python3`。后面的 `py_home` 会自动取得所选解释器的安装目录。[安装 pyenv 和 CPython](python-guide.md#221-安装-pyenv-并生成-venv311)
+
+```bash
+py="$(PYENV_VERSION=3.11.9 pyenv which python3.11)"
+```
 
 **2. 解压并配置。** 在交付 ZIP 所在目录运行解压命令。已解压时直接进入含 `CMakeLists.txt` 的目录。默认开启三个传输后端、RFIC 配置库、Python 绑定和扩展示例。
 
