@@ -401,7 +401,7 @@ Linux Bash
 
 ### 3.4 FM 音频接收与视频传输实验
 
-先用 4.3 的基础例程验证设备连接与 I/Q 收发。下面的运行命令使用 `pciex:0`。使用 `pcies:` 或 `usb3:` 时，需核对后端、设备的采样能力与收发方式。各组合的联机结果见 [兼容矩阵](compatibility.md)。
+先用[第 3.3 节的基础测试程序](#33-基础测试程序)验证设备连接与 I/Q 收发。下面的运行命令使用 `pciex:0`。使用 `pcies:` 或 `usb3:` 时，需核对后端、设备的采样能力与收发方式。各组合的联机结果见 [兼容矩阵](compatibility.md)。
 
 [构建通信实验](#341-构建通信实验) · [FM 音频接收](#342-fm-音频接收) · [视频传输](#343-视频传输)
 
@@ -625,7 +625,7 @@ export LD_LIBRARY_PATH="$PWD/../lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
   -g 5 -G 65 -c 0x1 -C 0x1 -N 30720 -r 2 -T 0
 ```
 
-`yunsdr_ss_pcies_multiport.c` 和 `yunsdr_ss_mrf16.c` 在 ZIP 中附带源码，本版由 CMake 的 `if(0)` 禁用。PCIES 联机使用 4.3.1 节的两个程序。
+`yunsdr_ss_pcies_multiport.c` 和 `yunsdr_ss_mrf16.c` 在 ZIP 中附带源码，本版由 CMake 的 `if(0)` 禁用。PCIES 联机使用[第 3.3.1 节 PCIES 双句柄测试](#331-pcies-双句柄测试)中的两个程序。
 
 ## 4. 函数参考
 
