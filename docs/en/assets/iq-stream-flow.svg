@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="676" viewBox="0 0 900 676" role="img" aria-labelledby="title">
+  <title id="title">Receive and transmit paths for IQ16 samples</title>
+  <rect width="900" height="676" fill="#ffffff" rx="14"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#18324e">
+    <text x="230" y="41" font-weight="bold" font-size="25" fill="#204d7e">Receive (RX)</text>
+
+    <g transform="translate(230 60)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#edf5fe" stroke="#99b9db" stroke-width="1.5"/>
+      <text y="42" font-weight="bold" font-size="22" fill="#18324e">RX input port</text>
+    </g>
+    <path d="M230 131 V148 H230 V158" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M224 154h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(230 165)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#edf5fe" stroke="#99b9db" stroke-width="1.5"/>
+      <text y="42" font-weight="bold" font-size="22" fill="#18324e">ADC and digital downconversion</text>
+    </g>
+    <path d="M230 236 V253 H230 V263" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M224 259h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(230 270)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#edf5fe" stroke="#99b9db" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">Device frames</text>
+      <text y="54" font-size="18" fill="#36546b">Channel, sample count and timestamp</text>
+    </g>
+    <path d="M230 341 V358 H230 V368" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M224 364h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(230 375)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#edf5fe" stroke="#99b9db" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">Host backend</text>
+      <text y="54" font-size="18" fill="#36546b">Unpack frames and copy by channel</text>
+    </g>
+    <path d="M230 446 V463 H230 V473" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M224 469h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(230 480)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#edf5fe" stroke="#99b9db" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">buffer[i] · IQ16</text>
+      <text y="54" font-size="18" fill="#36546b">Check the returned sample count</text>
+    </g>
+    <path d="M230 551 V568 H230 V578" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M224 574h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(230 585)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#edf5fe" stroke="#99b9db" stroke-width="1.5"/>
+      <text y="42" font-weight="bold" font-size="22" fill="#18324e">Per-channel files or DSP</text>
+    </g>
+    <text x="670" y="41" font-weight="bold" font-size="25" fill="#116861">Transmit (TX)</text>
+
+    <g transform="translate(670 60)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#e7f7f5" stroke="#7cbdb9" stroke-width="1.5"/>
+      <text y="42" font-weight="bold" font-size="22" fill="#18324e">Waveform or IQ16 file</text>
+    </g>
+    <path d="M670 131 V148 H670 V158" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M664 154h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(670 165)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#e7f7f5" stroke="#7cbdb9" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">Per-channel buffers</text>
+      <text y="54" font-size="18" fill="#36546b">Mask, sample count and TX tick</text>
+    </g>
+    <path d="M670 236 V253 H670 V263" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M664 259h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(670 270)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#e7f7f5" stroke="#7cbdb9" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">Host backend</text>
+      <text y="54" font-size="18" fill="#36546b">Split samples into frames</text>
+    </g>
+    <path d="M670 341 V358 H670 V368" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M664 364h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(670 375)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#e7f7f5" stroke="#7cbdb9" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">Device scheduler</text>
+      <text y="54" font-size="18" fill="#36546b">Schedule samples by transmit mode</text>
+    </g>
+    <path d="M670 446 V463 H670 V473" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M664 469h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(670 480)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#e7f7f5" stroke="#7cbdb9" stroke-width="1.5"/>
+      <text y="42" font-weight="bold" font-size="22" fill="#18324e">Digital upconversion and DAC</text>
+    </g>
+    <path d="M670 551 V568 H670 V578" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M664 574h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(670 585)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#e7f7f5" stroke="#7cbdb9" stroke-width="1.5"/>
+      <text y="42" font-weight="bold" font-size="22" fill="#18324e">TX output port</text>
+    </g>
+  </g>
+</svg>

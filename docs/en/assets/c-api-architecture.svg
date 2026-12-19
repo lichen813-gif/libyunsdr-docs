@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="660" viewBox="0 0 900 660" role="img" aria-labelledby="title">
+  <title id="title">libyunsdr C API architecture</title>
+  <rect width="900" height="660" fill="#ffffff" rx="14"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#18324e">
+    <g transform="translate(450 20)">
+      <rect x="-255" width="510" height="70" rx="10" fill="#edf5fe" stroke="#99b9db" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">C application</text>
+      <text y="54" font-size="18" fill="#36546b">Configure the radio and process samples</text>
+    </g>
+    <path d="M450 91 V105.5 H450 V113" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M444 109h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(450 120)">
+      <rect x="-255" width="510" height="70" rx="10" fill="#edf5fe" stroke="#99b9db" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">Public C API</text>
+      <text y="54" font-size="18" fill="#36546b">yunsdr_api_ss.h and device handle</text>
+    </g>
+    <path d="M450 191 V215.5 H229 V233" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M223 229h12l-6 11z" fill="#496b88"/>
+    <path d="M450 191 V215.5 H671 V233" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M665 229h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(229 240)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#e7f7f5" stroke="#7cbdb9" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">Control</text>
+      <text y="54" font-size="18" fill="#36546b">cmd_send / cmd_send_then_recv</text>
+    </g>
+    <g transform="translate(671 240)">
+      <rect x="-205" width="410" height="70" rx="10" fill="#e7f7f5" stroke="#7cbdb9" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">I/Q streaming</text>
+      <text y="54" font-size="18" fill="#36546b">stream_recv / stream_send</text>
+    </g>
+    <path d="M229 311 V338 H325 V358" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M319 354h12l-6 11z M223 322h12l-6 -11z" fill="#496b88"/>
+    <path d="M671 311 V338 H575 V358" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M569 354h12l-6 11z M665 322h12l-6 -11z" fill="#496b88"/>
+    <g transform="translate(450 365)">
+      <rect x="-255" width="510" height="70" rx="10" fill="#edf5fe" stroke="#99b9db" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">Compiled transport backends</text>
+      <text y="54" font-size="18" fill="#36546b">PCIEX / PCIES / USB3</text>
+    </g>
+    <path d="M450 436 V451.5 H450 V460" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M444 456h12l-6 11z M444 447h12l-6 -11z" fill="#496b88"/>
+    <g transform="translate(450 467)">
+      <rect x="-255" width="510" height="70" rx="10" fill="#f3f6fa" stroke="#afc1d2" stroke-width="1.5"/>
+      <text y="42" font-weight="bold" font-size="22" fill="#18324e">Device driver or libusb</text>
+    </g>
+    <path d="M450 538 V554 H450 V563" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M444 559h12l-6 11z M444 549h12l-6 -11z" fill="#496b88"/>
+    <g transform="translate(450 570)">
+      <rect x="-255" width="510" height="70" rx="10" fill="#f3f6fa" stroke="#afc1d2" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">SDR firmware and FPGA</text>
+      <text y="54" font-size="18" fill="#36546b">RF and clock control</text>
+    </g>
+  </g>
+</svg>

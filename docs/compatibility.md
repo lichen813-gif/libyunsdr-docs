@@ -1,5 +1,7 @@
 # 兼容矩阵
 
+**简体中文** · [English](en/compatibility.md) | [文档首页](../README.md)
+
 SDK 基线为 `libyunsdr-26-01-00.1.zip`（包内 `26.00.00.1`）。一行对应一组机型、镜像、驱动、主机与传输配置。联机记录见下表及机型接入页。[C 库与 Python 绑定构建](c-api.md#23-windows-和-linux-统一构建) · [运行 Python 例程](python-guide.md#2-准备-python-运行环境)
 
 | 机型 | 硬件修订 | SDK | 固件或 FPGA 镜像 | 主机与驱动 | 传输 | 功能与验证状态 |

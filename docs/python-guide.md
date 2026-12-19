@@ -1,5 +1,7 @@
 # libyunsdr Python 开发指南
 
+**简体中文** · [English](en/python-guide.md) | [文档首页](../README.md)
+
 适用 SDK 版本为 **`26.00.00.1`**。先取得配套例程，再按系统创建虚拟环境、放置运行库并运行脚本。
 
 [Windows 环境与 Spyder](#21-windows-x64) · [Linux 环境与 Spyder](#22-linux-x86-64-与-aarch64) · [运行配套例程](#3-运行配套例程) · [结果与截图](#4-查看结果与测试截图) · [API 与 IQ 数据](#5-api-与-iq-数据) · [常见问题](#6-常见问题)

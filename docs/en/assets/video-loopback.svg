@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="626" viewBox="0 0 900 626" role="img" aria-labelledby="title">
+  <title id="title">QPSK video loopback and local UDP ports</title>
+  <rect width="900" height="626" fill="#ffffff" rx="14"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#18324e">
+    <g transform="translate(450 20)">
+      <rect x="-260" width="520" height="70" rx="10" fill="#edf5fe" stroke="#99b9db" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">VLC sender</text>
+      <text y="54" font-size="18" fill="#36546b">MPEG-TS source</text>
+    </g>
+    <path d="M450 91 V118 H450 V138" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M444 134h12l-6 11z" fill="#496b88"/>
+    <text x="521" y="123" font-size="18" font-weight="bold" fill="#2b597e">UDP 1234</text>
+    <g transform="translate(450 145)">
+      <rect x="-260" width="520" height="70" rx="10" fill="#e7f7f5" stroke="#7cbdb9" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">Framing and QPSK modulation</text>
+      <text y="54" font-size="18" fill="#36546b">yunsdr_ss_txrx_video</text>
+    </g>
+    <path d="M450 216 V232 H450 V241" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M444 237h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(450 248)">
+      <rect x="-285" width="570" height="70" rx="10" fill="#183d60" stroke="#183d60" stroke-width="1.5"/>
+      <text y="42" font-weight="bold" font-size="22" fill="#fff">SDR TX  →  Attenuated RF loopback  →  SDR RX</text>
+    </g>
+    <path d="M450 319 V335 H450 V344" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M444 340h12l-6 11z" fill="#496b88"/>
+    <g transform="translate(450 351)">
+      <rect x="-260" width="520" height="70" rx="10" fill="#e7f7f5" stroke="#7cbdb9" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">Demodulation and MPEG-TS recovery</text>
+      <text y="54" font-size="18" fill="#36546b">yunsdr_ss_txrx_video</text>
+    </g>
+    <path d="M450 422 V478 H230 V527" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M224 523h12l-6 11z" fill="#496b88"/>
+    <path d="M450 422 V478 H670 V527" fill="none" stroke="#496b88" stroke-width="2.4"/>
+    <path d="M664 523h12l-6 11z" fill="#496b88"/>
+    <text x="300" y="510" font-size="18" font-weight="bold" fill="#2b597e">UDP 1235</text>
+    <text x="740" y="510" font-size="18" font-weight="bold" fill="#2b597e">UDP 1236</text>
+    <g transform="translate(230 534)">
+      <rect x="-200" width="400" height="70" rx="10" fill="#edf5fe" stroke="#99b9db" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">VLC receiver</text>
+      <text y="54" font-size="18" fill="#36546b">Video playback</text>
+    </g>
+    <g transform="translate(670 534)">
+      <rect x="-200" width="400" height="70" rx="10" fill="#f3f6fa" stroke="#afc1d2" stroke-width="1.5"/>
+      <text y="29" font-weight="bold" font-size="22" fill="#18324e">udp_qpsk.py</text>
+      <text y="54" font-size="18" fill="#36546b">Optional constellation plot</text>
+    </g>
+  </g>
+</svg>
