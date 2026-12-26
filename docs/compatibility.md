@@ -2,6 +2,18 @@
 
 **简体中文** · [English](en/compatibility.md) | [文档首页](../README.md)
 
+## 27.01.00.3
+
+[构建安装](build-27.md) · [RDMA 配置](rdma.md) · [线程绑核](rdma-performance.md)
+
+| 平台 | 接口 | 已验证范围 |
+| --- | --- | --- |
+| Windows x64，VS2019 v142 | PCIEX、PCIES、USB3 | 三种配置构建、安装、ABI 与 Python 导入通过。该平台不提供 RDMA。 |
+| Linux x86-64，Ubuntu 22.04 | Classic 及可选 RDMA UC | 六种构建组合，含仅 RDMA 和开启 IOVA。传统总线实物、IOVA 映射及固件升级尚未复测。 |
+| [Y750S](devices/y750s.md)，R5h FULL SR128 | Linux x86-64，100 GbE，TAP1 | 4T4R，30.72 MS/s 的 multiport 和 491.52、245.76 MS/s 的 rate，均为数字回环。 |
+
+## 26.00.00.1
+
 SDK 基线为 `libyunsdr-26-01-00.1.zip`（包内 `26.00.00.1`）。一行对应一组机型、镜像、驱动、主机与传输配置。联机记录见下表及机型接入页。[C 库与 Python 绑定构建](c-api.md#23-windows-和-linux-统一构建) · [运行 Python 例程](python-guide.md#2-准备-python-运行环境)
 
 | 机型 | 硬件修订 | SDK | 固件或 FPGA 镜像 | 主机与驱动 | 传输 | 功能与验证状态 |

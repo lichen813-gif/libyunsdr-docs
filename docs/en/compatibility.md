@@ -2,6 +2,18 @@
 
 [简体中文](../compatibility.md) · **English** | [Documentation home](../../README.md)
 
+## 27.01.00.3
+
+[Build and install](build-27.md) · [RDMA setup](rdma.md) · [CPU affinity](rdma-performance.md)
+
+| Platform | Transport | Verified scope |
+| --- | --- | --- |
+| Windows x64, VS2019 v142 | PCIEX, PCIES, USB3 | Three build combinations, installation, ABI and Python import. RDMA is unavailable. |
+| Linux x86-64, Ubuntu 22.04 | Classic and optional RDMA UC | Six build combinations including RDMA-only and IOVA-enabled builds. Traditional hardware, IOVA mapping and firmware updates remain untested. |
+| [Y750S](devices/y750s.md), R5h FULL SR128 | Linux x86-64, 100 GbE, TAP1 | 4T4R multiport at 30.72 MS/s and rate at 491.52 and 245.76 MS/s. Digital loopback only. |
+
+## 26.00.00.1
+
 The baseline is `libyunsdr-26-01-00.1.zip` (SDK `26.00.00.1`). Each row describes one combination of hardware, image, driver, host and transport. See the device guide for model-specific checks. [Build the C library and Python bindings](c-api.md#23-build-the-c-library-and-python-bindings-on-windows-and-linux) · [Run Python examples](python-guide.md#2-set-up-the-python-environment)
 
 | Model or test | Hardware revision | SDK | Firmware or FPGA image | Host and driver | Transport | Verification status |

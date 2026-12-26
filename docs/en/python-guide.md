@@ -2,6 +2,8 @@
 
 [简体中文](../python-guide.md) · **English** | [Documentation home](../../README.md)
 
+> **27.01.00.3** · See [Python bindings](build-27.md) for the matching CPython version and import test. The [RDMA verification](devices/y750s.md) used C programs. The examples below target the earlier SDK.
+
 This guide covers SDK **`26.00.00.1`**. Get the matching examples, create a virtual environment for your operating system, copy the runtime files and run the scripts.
 
 [Windows and Spyder](#21-windows-x64) · [Linux and Spyder](#22-linux-x86-64-and-aarch64) · [Run the examples](#3-run-the-examples) · [Results and screenshots](#4-results-and-screenshots) · [API and I/Q data](#5-api-and-iq-data) · [Troubleshooting](#6-troubleshooting)

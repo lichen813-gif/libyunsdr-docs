@@ -2,6 +2,8 @@
 
 [简体中文](../c-api.md) · **English** | [Documentation home](../../README.md)
 
+> **27.01.00.3** · [Build and installation](build-27.md) · [RDMA multiport API and examples](rdma.md) · [Linux tuning](rdma-performance.md). The sections below describe the earlier SDK.
+
 This guide covers `libyunsdr-26-01-00.1.zip`. The SDK source declares version **`26.00.00.1`**. Include `yunsdr_api_ss.h` and use the `yunsdr_ss` host library to open a device, configure the radio, stream I/Q samples and work with timestamps. Check the supported transports, channel mappings and parameter ranges for your model and firmware.
 
 [Installation](#2-download-build-and-install) · [Windows](#231-windows-x64) · [Linux](#232-linux-x86-64-and-aarch64) · [Examples](#3-run-the-sdk-examples) · [FM and video](#fm-video) · [API reference](#4-api-reference) · [Architecture](#5-software-architecture) · [I/Q data](#6-iq-format-and-data-flow) · [Synchronization and troubleshooting](#7-timestamps-synchronization-and-troubleshooting)
